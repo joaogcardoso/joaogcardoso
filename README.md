@@ -51,6 +51,6 @@ Atualmente estou no 5º período do curso de Engenharia da Computação em uma i
 # 📊 GitHub Status
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=joaogcardoso&locale=en&mode=daily&theme=react&hide_border=true" height="300" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=joaogcardoso&locale=en&mode=daily&theme=react&hide_border=true" height="250" alt="GitHub Streak Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaogcardoso&layout=compact&langs_count=8&theme=react&hide_border=true" height="300" alt="Top Languages Graph" />
 </div>
