@@ -51,16 +51,6 @@ Atualmente estou no 5º período do curso de Engenharia da Computação em uma i
 # 📊 GitHub Status
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=joaogcardoso&locale=en&mode=daily&theme=react&hide_border=false&border_radius=5" height="150" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=joaogcardoso&locale=en&mode=daily&theme=react&hide_border=true" height="150" alt="GitHub Streak Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaogcardoso&layout=compact&theme=react&hide_border=true" height="150" alt="Top Languages Graph" />
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaogcardoso/joaogcardoso/pacman-output/pacman-contribution-graph-dark.svg?game=pacman" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joaogcardoso/joaogcardoso/pacman-output/pacman-contribution-graph.svg?game=pacman" />
-    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/joaogcardoso/joaogcardoso/pacman-output/pacman-contribution-graph.svg?game=pacman" />
-  </picture>
 </div>
